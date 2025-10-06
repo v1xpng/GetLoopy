@@ -3,7 +3,10 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/GetLoopy.iml" filepath="$PROJECT_DIR$/GetLoopy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TaskFive/TaskFive.iml" filepath="$PROJECT_DIR$/TaskFive/TaskFive.iml" />
       <module fileurl="file://$PROJECT_DIR$/TaskFour/TaskFour.iml" filepath="$PROJECT_DIR$/TaskFour/TaskFour.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TaskSeven/TaskSeven.iml" filepath="$PROJECT_DIR$/TaskSeven/TaskSeven.iml" />
+      <module fileurl="file://$PROJECT_DIR$/TaskSix/TaskSix.iml" filepath="$PROJECT_DIR$/TaskSix/TaskSix.iml" />
       <module fileurl="file://$PROJECT_DIR$/TaskThree/TaskThree.iml" filepath="$PROJECT_DIR$/TaskThree/TaskThree.iml" />
       <module fileurl="file://$PROJECT_DIR$/TaskTwo/TaskTwo.iml" filepath="$PROJECT_DIR$/TaskTwo/TaskTwo.iml" />
     </modules>
